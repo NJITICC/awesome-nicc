@@ -1,0 +1,11 @@
+name: Encode-Decode
+website_url: https://encode-decode.com/ctf-tools/
+description: Browser tools for CTF strings, hashes, and tokens, with a chain decoder for stacked encodings.
+licenses:
+  - Proprietary
+  - Freeware
+platforms:
+  - Web App
+tags:
+  - Crypto
+archived: false
